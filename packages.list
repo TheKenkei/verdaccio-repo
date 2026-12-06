@@ -292,6 +292,7 @@ eslint-plugin-react-hooks
 eslint-plugin-react-refresh
 eslint-plugin-regexp
 eslint-plugin-unused-imports
+event-source-plus
 execa
 express
 fs-extra
