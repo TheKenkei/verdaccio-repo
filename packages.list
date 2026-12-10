@@ -327,6 +327,7 @@ npm-run-all
 nx
 parse5
 patch-package
+pnpm 
 postinstall-postinstall
 prettier
 prism-react-renderer
